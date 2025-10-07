@@ -1,0 +1,10 @@
+# requirements.txt
+pandas
+numpy
+scikit-learn
+nltk
+joblib
+streamlit
+shap
+matplotlib
+plotly
